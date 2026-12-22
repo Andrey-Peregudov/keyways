@@ -1,0 +1,314 @@
+[
+  {
+    "d_min": 6, "d_max": 8, "inclusive_min": true,
+    "key_section": "2x2", "b": 2, "h": 2,
+    "tol_b": {
+      "free": {"shaft": "+0,025 / 0", "hub": "+0,060 / +0,020"},
+      "normal": {"shaft": "-0,004 / -0,029", "hub": "+0,012 / -0,012"},
+      "tight": {"shaft_and_hub": "-0,006 / -0,031"}
+    },
+    "t1": 1.2, "t1_tol": "+0,1 / 0",
+    "t2": 1.0, "t2_tol": "+0,1 / 0",
+    "r_max": 0.16, "r_min": 0.08
+  },
+  {
+    "d_min": 8, "d_max": 10, "inclusive_min": false,
+    "key_section": "3x3", "b": 3, "h": 3,
+    "tol_b": {
+      "free": {"shaft": "+0,025 / 0", "hub": "+0,060 / +0,020"},
+      "normal": {"shaft": "-0,004 / -0,029", "hub": "+0,012 / -0,012"},
+      "tight": {"shaft_and_hub": "-0,006 / -0,031"}
+    },
+    "t1": 1.8, "t1_tol": "+0,1 / 0",
+    "t2": 1.4, "t2_tol": "+0,1 / 0",
+    "r_max": 0.16, "r_min": 0.08
+  },
+  {
+    "d_min": 10, "d_max": 12, "inclusive_min": false,
+    "key_section": "4x4", "b": 4, "h": 4,
+    "tol_b": {
+      "free": {"shaft": "+0,030 / 0", "hub": "+0,078 / +0,030"},
+      "normal": {"shaft": "0 / -0,030", "hub": "+0,015 / -0,015"},
+      "tight": {"shaft_and_hub": "-0,012 / -0,042"}
+    },
+    "t1": 2.5, "t1_tol": "+0,1 / 0",
+    "t2": 1.8, "t2_tol": "+0,1 / 0",
+    "r_max": 0.25, "r_min": 0.16
+  },
+  {
+    "d_min": 12, "d_max": 17, "inclusive_min": false,
+    "key_section": "5x5", "b": 5, "h": 5,
+    "tol_b": {
+      "free": {"shaft": "+0,030 / 0", "hub": "+0,078 / +0,030"},
+      "normal": {"shaft": "0 / -0,030", "hub": "+0,015 / -0,015"},
+      "tight": {"shaft_and_hub": "-0,012 / -0,042"}
+    },
+    "t1": 3.0, "t1_tol": "+0,1 / 0",
+    "t2": 2.3, "t2_tol": "+0,1 / 0",
+    "r_max": 0.25, "r_min": 0.16
+  },
+  {
+    "d_min": 17, "d_max": 22, "inclusive_min": false,
+    "key_section": "6x6", "b": 6, "h": 6,
+    "tol_b": {
+      "free": {"shaft": "+0,030 / 0", "hub": "+0,078 / +0,030"},
+      "normal": {"shaft": "0 / -0,030", "hub": "+0,015 / -0,015"},
+      "tight": {"shaft_and_hub": "-0,012 / -0,042"}
+    },
+    "t1": 3.5, "t1_tol": "+0,1 / 0",
+    "t2": 2.8, "t2_tol": "+0,1 / 0",
+    "r_max": 0.25, "r_min": 0.16
+  },
+  {
+    "d_min": 22, "d_max": 30, "inclusive_min": false,
+    "key_section": "7x7; 8x7", "b": 8, "h": 7,
+    "tol_b": {
+      "free": {"shaft": "+0,036 / 0", "hub": "+0,098 / +0,040"},
+      "normal": {"shaft": "0 / -0,036", "hub": "+0,018 / -0,018"},
+      "tight": {"shaft_and_hub": "-0,015 / -0,051"}
+    },
+    "t1": 4.0, "t1_tol": "+0,2 / 0",
+    "t2": 3.3, "t2_tol": "+0,2 / 0",
+    "r_max": 0.4, "r_min": 0.25
+  },
+  {
+    "d_min": 30, "d_max": 38, "inclusive_min": false,
+    "key_section": "10x8", "b": 10, "h": 8,
+    "tol_b": {
+      "free": {"shaft": "+0,036 / 0", "hub": "+0,098 / +0,040"},
+      "normal": {"shaft": "0 / -0,036", "hub": "+0,018 / -0,018"},
+      "tight": {"shaft_and_hub": "-0,015 / -0,051"}
+    },
+    "t1": 5.0, "t1_tol": "+0,2 / 0",
+    "t2": 3.3, "t2_tol": "+0,2 / 0",
+    "r_max": 0.4, "r_min": 0.25
+  },
+  {
+    "d_min": 38, "d_max": 44, "inclusive_min": false,
+    "key_section": "12x8", "b": 12, "h": 8,
+    "tol_b": {
+      "free": {"shaft": "+0,043 / 0", "hub": "+0,120 / +0,050"},
+      "normal": {"shaft": "0 / -0,043", "hub": "+0,021 / -0,021"},
+      "tight": {"shaft_and_hub": "-0,018 / -0,061"}
+    },
+    "t1": 5.0, "t1_tol": "+0,2 / 0",
+    "t2": 3.3, "t2_tol": "+0,2 / 0",
+    "r_max": 0.4, "r_min": 0.25
+  },
+  {
+    "d_min": 44, "d_max": 50, "inclusive_min": false,
+    "key_section": "14x9", "b": 14, "h": 9,
+    "tol_b": {
+      "free": {"shaft": "+0,043 / 0", "hub": "+0,120 / +0,050"},
+      "normal": {"shaft": "0 / -0,043", "hub": "+0,021 / -0,021"},
+      "tight": {"shaft_and_hub": "-0,018 / -0,061"}
+    },
+    "t1": 5.5, "t1_tol": "+0,2 / 0",
+    "t2": 3.8, "t2_tol": "+0,2 / 0",
+    "r_max": 0.4, "r_min": 0.25
+  },
+  {
+    "d_min": 50, "d_max": 58, "inclusive_min": false,
+    "key_section": "16x10", "b": 16, "h": 10,
+    "tol_b": {
+      "free": {"shaft": "+0,043 / 0", "hub": "+0,120 / +0,050"},
+      "normal": {"shaft": "0 / -0,043", "hub": "+0,021 / -0,021"},
+      "tight": {"shaft_and_hub": "-0,018 / -0,061"}
+    },
+    "t1": 6.0, "t1_tol": "+0,2 / 0",
+    "t2": 4.3, "t2_tol": "+0,2 / 0",
+    "r_max": 0.4, "r_min": 0.25
+  },
+  {
+    "d_min": 58, "d_max": 65, "inclusive_min": false,
+    "key_section": "18x11", "b": 18, "h": 11,
+    "tol_b": {
+      "free": {"shaft": "+0,043 / 0", "hub": "+0,120 / +0,050"},
+      "normal": {"shaft": "0 / -0,043", "hub": "+0,021 / -0,021"},
+      "tight": {"shaft_and_hub": "-0,018 / -0,061"}
+    },
+    "t1": 7.0, "t1_tol": "+0,2 / 0",
+    "t2": 4.4, "t2_tol": "+0,2 / 0",
+    "r_max": 0.4, "r_min": 0.25
+  },
+  {
+    "d_min": 65, "d_max": 75, "inclusive_min": false,
+    "key_section": "20x12", "b": 20, "h": 12,
+    "tol_b": {
+      "free": {"shaft": "+0,052 / 0", "hub": "+0,149 / +0,065"},
+      "normal": {"shaft": "0 / -0,052", "hub": "+0,026 / -0,026"},
+      "tight": {"shaft_and_hub": "-0,022 / -0,074"}
+    },
+    "t1": 7.5, "t1_tol": "+0,2 / 0",
+    "t2": 4.9, "t2_tol": "+0,2 / 0",
+    "r_max": 0.6, "r_min": 0.4
+  },
+  {
+    "d_min": 75, "d_max": 85, "inclusive_min": false,
+    "key_section": "22x14", "b": 22, "h": 14,
+    "tol_b": {
+      "free": {"shaft": "+0,052 / 0", "hub": "+0,149 / +0,065"},
+      "normal": {"shaft": "0 / -0,052", "hub": "+0,026 / -0,026"},
+      "tight": {"shaft_and_hub": "-0,022 / -0,074"}
+    },
+    "t1": 9.0, "t1_tol": "+0,2 / 0",
+    "t2": 5.4, "t2_tol": "+0,2 / 0",
+    "r_max": 0.6, "r_min": 0.4
+  },
+  {
+    "d_min": 85, "d_max": 95, "inclusive_min": false,
+    "key_section": "24x14; 25x14", "b": 25, "h": 14,
+    "tol_b": {
+      "free": {"shaft": "+0,052 / 0", "hub": "+0,149 / +0,065"},
+      "normal": {"shaft": "0 / -0,052", "hub": "+0,026 / -0,026"},
+      "tight": {"shaft_and_hub": "-0,022 / -0,074"}
+    },
+    "t1": 9.0, "t1_tol": "+0,2 / 0",
+    "t2": 5.4, "t2_tol": "+0,2 / 0",
+    "r_max": 0.6, "r_min": 0.4
+  },
+  {
+    "d_min": 95, "d_max": 110, "inclusive_min": false,
+    "key_section": "28x16", "b": 28, "h": 16,
+    "tol_b": {
+      "free": {"shaft": "+0,052 / 0", "hub": "+0,149 / +0,065"},
+      "normal": {"shaft": "0 / -0,052", "hub": "+0,026 / -0,026"},
+      "tight": {"shaft_and_hub": "-0,022 / -0,074"}
+    },
+    "t1": 10.0, "t1_tol": "+0,2 / 0",
+    "t2": 6.4, "t2_tol": "+0,2 / 0",
+    "r_max": 0.6, "r_min": 0.4
+  },
+  {
+    "d_min": 110, "d_max": 130, "inclusive_min": false,
+    "key_section": "32x18", "b": 32, "h": 18,
+    "tol_b": {
+      "free": {"shaft": "+0,062 / 0", "hub": "+0,180 / +0,080"},
+      "normal": {"shaft": "0 / -0,062", "hub": "+0,031 / -0,031"},
+      "tight": {"shaft_and_hub": "-0,026 / -0,088"}
+    },
+    "t1": 11.0, "t1_tol": "+0,2 / 0",
+    "t2": 7.4, "t2_tol": "+0,2 / 0",
+    "r_max": 0.6, "r_min": 0.4
+  },
+  {
+    "d_min": 130, "d_max": 150, "inclusive_min": false,
+    "key_section": "36x20", "b": 36, "h": 20,
+    "tol_b": {
+      "free": {"shaft": "+0,062 / 0", "hub": "+0,180 / +0,080"},
+      "normal": {"shaft": "0 / -0,062", "hub": "+0,031 / -0,031"},
+      "tight": {"shaft_and_hub": "-0,026 / -0,088"}
+    },
+    "t1": 12.0, "t1_tol": "+0,3 / 0",
+    "t2": 8.4, "t2_tol": "+0,3 / 0",
+    "r_max": 1.0, "r_min": 0.7
+  },
+  {
+    "d_min": 150, "d_max": 170, "inclusive_min": false,
+    "key_section": "40x22", "b": 40, "h": 22,
+    "tol_b": {
+      "free": {"shaft": "+0,062 / 0", "hub": "+0,180 / +0,080"},
+      "normal": {"shaft": "0 / -0,062", "hub": "+0,031 / -0,031"},
+      "tight": {"shaft_and_hub": "-0,026 / -0,088"}
+    },
+    "t1": 13.0, "t1_tol": "+0,3 / 0",
+    "t2": 9.4, "t2_tol": "+0,3 / 0",
+    "r_max": 1.0, "r_min": 0.7
+  },
+  {
+    "d_min": 170, "d_max": 200, "inclusive_min": false,
+    "key_section": "45x25", "b": 45, "h": 25,
+    "tol_b": {
+      "free": {"shaft": "+0,062 / 0", "hub": "+0,180 / +0,080"},
+      "normal": {"shaft": "0 / -0,062", "hub": "+0,031 / -0,031"},
+      "tight": {"shaft_and_hub": "-0,026 / -0,088"}
+    },
+    "t1": 15.0, "t1_tol": "+0,3 / 0",
+    "t2": 10.4, "t2_tol": "+0,3 / 0",
+    "r_max": 1.0, "r_min": 0.7
+  },
+  {
+    "d_min": 200, "d_max": 230, "inclusive_min": false,
+    "key_section": "50x28", "b": 50, "h": 28,
+    "tol_b": {
+      "free": {"shaft": "+0,062 / 0", "hub": "+0,180 / +0,080"},
+      "normal": {"shaft": "0 / -0,062", "hub": "+0,031 / -0,031"},
+      "tight": {"shaft_and_hub": "-0,026 / -0,088"}
+    },
+    "t1": 17.0, "t1_tol": "+0,3 / 0",
+    "t2": 11.4, "t2_tol": "+0,3 / 0",
+    "r_max": 1.0, "r_min": 0.7
+  },
+  {
+    "d_min": 230, "d_max": 260, "inclusive_min": false,
+    "key_section": "56x32", "b": 56, "h": 32,
+    "tol_b": {
+      "free": {"shaft": "+0,074 / 0", "hub": "+0,220 / +0,100"},
+      "normal": {"shaft": "0 / -0,074", "hub": "+0,037 / -0,037"},
+      "tight": {"shaft_and_hub": "-0,032 / -0,106"}
+    },
+    "t1": 20.0, "t1_tol": "+0,3 / 0",
+    "t2": 12.4, "t2_tol": "+0,3 / 0",
+    "r_max": 1.6, "r_min": 1.2
+  },
+  {
+    "d_min": 260, "d_max": 290, "inclusive_min": false,
+    "key_section": "63x32", "b": 63, "h": 32,
+    "tol_b": {
+      "free": {"shaft": "+0,074 / 0", "hub": "+0,220 / +0,100"},
+      "normal": {"shaft": "0 / -0,074", "hub": "+0,037 / -0,037"},
+      "tight": {"shaft_and_hub": "-0,032 / -0,106"}
+    },
+    "t1": 20.0, "t1_tol": "+0,3 / 0",
+    "t2": 12.4, "t2_tol": "+0,3 / 0",
+    "r_max": 1.6, "r_min": 1.2
+  },
+  {
+    "d_min": 290, "d_max": 330, "inclusive_min": false,
+    "key_section": "70x36", "b": 70, "h": 36,
+    "tol_b": {
+      "free": {"shaft": "+0,074 / 0", "hub": "+0,220 / +0,100"},
+      "normal": {"shaft": "0 / -0,074", "hub": "+0,037 / -0,037"},
+      "tight": {"shaft_and_hub": "-0,032 / -0,106"}
+    },
+    "t1": 22.0, "t1_tol": "+0,3 / 0",
+    "t2": 14.4, "t2_tol": "+0,3 / 0",
+    "r_max": 1.6, "r_min": 1.2
+  },
+  {
+    "d_min": 330, "d_max": 380, "inclusive_min": false,
+    "key_section": "80x40", "b": 80, "h": 40,
+    "tol_b": {
+      "free": {"shaft": "+0,074 / 0", "hub": "+0,220 / +0,100"},
+      "normal": {"shaft": "0 / -0,074", "hub": "+0,037 / -0,037"},
+"tight": {"shaft_and_hub": "-0,032 / -0,106"}
+},
+"t1": 25.0, "t1_tol": "+0,3 / 0",
+"t2": 15.4, "t2_tol": "+0,3 / 0",
+"r_max": 1.6, "r_min": 1.2
+},
+{
+"d_min": 380, "d_max": 440, "inclusive_min": false,
+"key_section": "90x45", "b": 90, "h": 45,
+"tol_b": {
+"free": {"shaft": "+0,087 / 0", "hub": "+0,260 / +0,120"},
+"normal": {"shaft": "0 / -0,087", "hub": "+0,043 / -0,043"},
+"tight": {"shaft_and_hub": "-0,037 / -0,124"}
+},
+"t1": 28.0, "t1_tol": "+0,3 / 0",
+"t2": 17.4, "t2_tol": "+0,3 / 0",
+"r_max": 2.5, "r_min": 2.0
+},
+{
+"d_min": 440, "d_max": 500, "inclusive_min": false,
+"key_section": "100x50", "b": 100, "h": 50,
+"tol_b": {
+"free": {"shaft": "+0,087 / 0", "hub": "+0,260 / +0,120"},
+"normal": {"shaft": "0 / -0,087", "hub": "+0,043 / -0,043"},
+"tight": {"shaft_and_hub": "-0,037 / -0,124"}
+},
+"t1": 31.0, "t1_tol": "+0,3 / 0",
+"t2": 19.5, "t2_tol": "+0,3 / 0",
+"r_max": 2.5, "r_min": 2.0
+}
+]
